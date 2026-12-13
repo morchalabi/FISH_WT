@@ -296,5 +296,3 @@ ggsave(plot = combined_, filename = "Spatial_maps_clusters.png", device = 'png',
 #                  max.cutoff = 'q99', min.cutoff = 'q30',
 #                  pt.size = .7, label = T, label.size = 5, label.color = 'blue3',
 #                  order = T, cols = c("grey90", "red3"), coord.fixed = T)
-
-Rerun from step 5
